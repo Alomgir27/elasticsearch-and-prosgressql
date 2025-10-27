@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+elasticsearch<9.0.0,>=8.11.0
+pydantic
